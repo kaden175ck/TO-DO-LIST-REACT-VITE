@@ -1,5 +1,6 @@
 # React+Vite To Do List
-Demo：https://kaden175ck.github.io/-TO-DO-LIST-REACT/
+
+Demo：https://kaden175ck.github.io/TO-DO-LIST-REACT-VITE/
 
 ![website screenshot](./screenshot.png)
 
@@ -8,8 +9,8 @@ Demo：https://kaden175ck.github.io/-TO-DO-LIST-REACT/
 Please follow the instructions below:
 
 ```
-git clone https://github.com/kaden175ck/reactSimpleTodo.git
-cd reactSimpleTodo
+git clone https://github.com/kaden175ck/TO-DO-LIST-REACT-VITE.git
+cd TO-DO-LIST-REACT-VITE
 npm install
 npm run dev
 ```
